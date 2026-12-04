@@ -3,7 +3,7 @@ const CONTACTS = {
   zhb:     { phone: "17786885315", qr: "assets/images/wxcode/zhb.png" },
   zjy:     { phone: "13042061151", qr: "assets/images/wxcode/jun.png" },
   cjc:     { phone: "17344579359", qr: "assets/images/wxcode/cjc.webp" },
-  lhz:     { phone: "19325940342", qr: "assets/images/wxcode/lhz.jpg" }
+  lhz:     { phone: "19325940342", qr: "assets/images/wxcode/lhz.webp" }
 };
 
 function getContactByCode() {
